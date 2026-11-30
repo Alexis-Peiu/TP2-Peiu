@@ -1,4 +1,6 @@
 {
+    "name": "tp2r507",
+    "description": "TP2R507",
     "type": "project",
     "license": "proprietary",
     "minimum-stability": "dev",
